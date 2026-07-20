@@ -1,12 +1,12 @@
 import { FileTextIcon, Github, Linkedin, Mail, TwitterIcon } from "lucide-react";
 import { cncvault, devrank, elastica, evapro, globalxport, governai, recovery, studysnap, vanadhikar } from "../../public/projects";
-import { Laptop, Smartphone, Headphones, Monitor, Keyboard, Server } from 'lucide-react';
+import { Laptop, Smartphone, Headphones, Monitor, Server, Tablet } from 'lucide-react';
 
 export const myself = {
     name: "GOWTHAM C D",
     firstName: "GOWTHAM",
     lastName: "C D",
-    profilePicture: "/me.jpg",
+    profilePicture: "/avatar.jpeg",
     gallaryImages: [
         "/me.jpg",
         "/me2.jpeg",
@@ -62,21 +62,21 @@ export const myself = {
     hardwareData: [
         {
             id: "DEV.01",
-            name: "Lenovo IdeaPad 3",
+            name: "Dell Laptop",
             status: "ONLINE",
             icon: Laptop,
-            specs: ["NVIDIA RTX 3050 GPU", "16GB DDR5 / 512GB SSD", "120Hz Primary Display"]
+            specs: ["Intel Core i5-1235U", "16GB RAM", "Primary Workstation"]
         },
         {
             id: "MOB.02",
-            name: "Poco X5",
+            name: "Samsung Galaxy F15",
             status: "SYNCED",
             icon: Smartphone,
             specs: ["6GB RAM / 128GB ROM", "120Hz AMOLED Screen", "Mobile Testing Uplink"]
         },
         {
             id: "AUD.03",
-            name: "Rockerz 650 Pro",
+            name: "boAt Airdopes 240",
             status: "ACTIVE",
             icon: Headphones,
             specs: ["Dolby Atmos Supported", "Over-Ear Isolation", "Deep Focus Enabler"]
@@ -90,10 +90,10 @@ export const myself = {
         },
         {
             id: "INP.05",
-            name: "Mech Keyboard",
+            name: "iPad",
             status: "LINKED",
-            icon: Keyboard,
-            specs: ["Tactile/Linear Switches", "Custom Keycaps", "High-APM Input"]
+            icon: Tablet,
+            specs: ["16GB RAM / 256GB Storage", "Touch Interface", "Portable Workstation"]
         },
         {
             id: "SRV.06",

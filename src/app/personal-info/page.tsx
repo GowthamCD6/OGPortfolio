@@ -1,6 +1,6 @@
 'use client';
 import { Section } from '@/lib/redux/slices/sectionSlice/sectionSlice';
-import { Github, Linkedin, Mail, Twitter, Laptop, Smartphone, Headphones, Monitor, Terminal, Keyboard, Server, Camera } from 'lucide-react';
+import { Github, Linkedin, Mail, Instagram, Laptop, Smartphone, Headphones, Monitor, Terminal, Keyboard, Server, Camera } from 'lucide-react';
 import Image from 'next/image';
 import { motion } from 'framer-motion';
 
@@ -74,10 +74,10 @@ export default function PersonalInfo() {
 
                 <div className="relative w-full h-full overflow-hidden bg-[#111]">
                   <Image
-                    src={myself.githubImg}
+                    src={myself.profilePicture}
                     alt="GOWTHAM C D"
                     fill
-                    className="object-cover grayscale contrast-125 group-hover:grayscale-0 group-hover:contrast-100 transition-all duration-500"
+                    className="object-cover object-top grayscale contrast-125 group-hover:grayscale-0 group-hover:contrast-100 transition-all duration-500"
                   />
                   <div
                     className="absolute inset-0 opacity-20 mix-blend-overlay pointer-events-none"
@@ -107,7 +107,7 @@ export default function PersonalInfo() {
             <div className="flex flex-wrap items-center gap-3 font-mono">
               <SocialExec icon={<Github size={14} />} text="GitHub.exe" href="https://github.com/GowthamCD6" />
               <SocialExec icon={<Linkedin size={14} />} text="LinkedIn.sh" href="https://www.linkedin.com/in/gowtham-c-d-700245358/" />
-              <SocialExec icon={<Twitter size={14} />} text="Twitter.bat" href="#" />
+              <SocialExec icon={<Instagram size={14} />} text="Instagram.bat" href="https://www.instagram.com/myself_gowtham_6/?hl=en" />
               <SocialExec icon={<Mail size={14} />} text="Ping_Me" href="mailto:gowthamnaveen124@gmail.com" primary />
             </div>
           </motion.div>
@@ -213,7 +213,7 @@ export default function PersonalInfo() {
 
           <motion.div variants={itemVariants} className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {myself.gallaryImages.map((src, index) => (
-              <div key={index} className="aspect-square relative border-2 border-[#333] bg-[#0a0a0a] p-1 group overflow-hidden hover:border-[#fcee0a] transition-colors duration-300">
+              <div key={index} className="aspect-[3/4] relative border-2 border-[#333] bg-[#0a0a0a] p-1 group overflow-hidden hover:border-[#fcee0a] transition-colors duration-300">
                 {/* Data Overlays */}
                 <div className="absolute top-0 left-0 z-20 bg-[#111] px-2 py-1 text-[9px] font-mono text-[#fcee0a]/70 border-b border-r border-[#333] group-hover:text-[#fcee0a] group-hover:border-[#fcee0a]">
                   REC_00{index + 1}
@@ -231,7 +231,7 @@ export default function PersonalInfo() {
                     src={src}
                     alt={`Gallery Image ${index + 1}`}
                     fill
-                    className="object-cover grayscale contrast-125 brightness-75 group-hover:grayscale-0 group-hover:contrast-100 group-hover:brightness-100 transition-all duration-500 group-hover:scale-105"
+                    className="object-cover object-top grayscale contrast-125 brightness-75 group-hover:grayscale-0 group-hover:contrast-100 group-hover:brightness-100 transition-all duration-500 group-hover:scale-105"
                   />
                   {/* Scanlines */}
                   <div
@@ -266,18 +266,14 @@ export default function PersonalInfo() {
             </div>
 
             <div className="mt-4 space-y-6">
-              <p>
-                My journey into software engineering started with a fascination for how systems fit together. I don't just write code; I design solutions. Over the past few years, I've transitioned from building simple frontends to architecting comprehensive full-stack platforms.
-              </p>
+              {myself.publicDescription.split('<br/>').map((text, i) => (
+                <p key={i}>{text}</p>
+              ))}
 
               <div className="border-l-2 border-[#fcee0a] bg-gradient-to-r from-[#fcee0a]/10 to-transparent p-4 text-white italic shadow-inner">
                 <span className="text-[#fcee0a] font-bold not-italic mr-2">{'>'}</span>
-                "The best code is no code at all. The second best is code that is easy to delete."
+                "My internship taught me the true manifestation of an entrepreneur—learning that building systems is as much about mindset and executing a vision as it is about writing code."
               </div>
-
-              <p>
-                During my internship at the <span className="text-[#00f0ff]">Police Department</span>, I developed AI-driven solutions and built platforms to manage large-scale operations. Currently, I am actively building <span className="text-[#00f0ff]">GlobalXport</span>—an AI-powered startup aiming to automate compliance and international trade documentation for SMBs in India.
-              </p>
 
               <div className="mt-8 border-t border-[#333] pt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div>
@@ -285,9 +281,9 @@ export default function PersonalInfo() {
                     {'>'} EXECUTING: hobbies.sh
                   </div>
                   <ul className="space-y-3">
-                    <li className="flex gap-3"><span className="text-[#333]">01</span> Lifting heavy things and maintaining system endurance.</li>
-                    <li className="flex gap-3"><span className="text-[#333]">02</span> Decoding sci-fi/fantasy literature.</li>
-                    <li className="flex gap-3"><span className="text-[#333]">03</span> Tinkering with UI designs and 3D modeling.</li>
+                    <li className="flex gap-3"><span className="text-[#333]">01</span> Gym enthusiast — building discipline, strength, and consistency.</li>
+                    <li className="flex gap-3"><span className="text-[#333]">02</span> Anime lover — always exploring great stories and characters.</li>
+                    <li className="flex gap-3"><span className="text-[#333]">03</span> LeetCode grinder — solving DSA problems daily to master algorithms and crack top tech interviews.</li>
                   </ul>
                 </div>
                 {/* ASCII Art Decoration */}
@@ -370,18 +366,6 @@ function HardwareModule({ icon, id, name, status, specs }: { icon: JSX.Element, 
     </div>
   );
 }
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
