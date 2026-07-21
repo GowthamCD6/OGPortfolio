@@ -145,43 +145,33 @@ export const myself = {
     achievements: [
         {
             id: 'ACHV-001',
-            title: 'Top 50 Campus Startups - Google for Startups × Campus Fund 2025',
-            date: 'JAN 2025',
-            tag: 'SYS.AWARD',
-            status: 'VERIFIED',
-            image: '/achievements/google-startups.png',
-            description: 'Chosen for the Google for Startups × Campus Fund 2025, receiving $250,000 US in Google Cloud credits.',
+            title: 'Salem School Tech Project',
+            date: '2026',
+            tag: 'SYS.PROJECT',
+            status: 'COMPLETED',
+            image: '/achievements/salemSchool.jpeg',
+            description: 'Visited Salem School to develop and deliver a comprehensive school management project, bridging the gap between education and technology.',
             link: { label: 'VIEW_RECORD', url: '#' }
         },
         {
             id: 'ACHV-002',
-            title: 'Smart India Hackathon Finalist',
-            date: 'DEC 2024',
-            tag: 'SYS.AWARD',
+            title: 'Frontend Development Seminar',
+            date: '2026',
+            tag: 'SYS.SEMINAR',
             status: 'VERIFIED',
-            image: '/achievements/sih2024.png',
-            description: 'Selected as a finalist in Smart India Hackathon 2024 for building a smart parking system for the Thoothukudi Police Department.',
-            link: { label: 'VIEW_RECORD', url: 'https://www.linkedin.com/posts/girish-gaikwad2055_growththroughlearning-sih2024-amazonshambhav-activity-7274111472371220480-HKxS?utm_source=share&utm_medium=member_desktop&rcm=ACoAAErbVJsBJw6jHtS7-6Rl8GcGYu-CJFf99oE' }
+            image: '/achievements/Seminor.jpeg',
+            description: 'Conducted a 3-month intensive seminar for over 300 students, teaching modern frontend development and empowering the next generation of engineers.',
+            link: { label: 'VIEW_RECORD', url: '#' }
         },
         {
             id: 'ACHV-003',
-            title: '3rd Place - IIT Delhi Blue Print Challenge',
-            date: 'FEB 2025',
+            title: 'Hack Club iPad & Domain Grant',
+            date: '2026',
             tag: 'SYS.AWARD',
             status: 'VERIFIED',
-            image: '/achievements/econ2025.png',
-            description: 'Secured third place at IIT Delhi\'s Blue Print Challenge by designing and building an innovative tech solution under pressure.',
-            link: { label: 'VIEW_RECORD', url: 'https://www.linkedin.com/posts/girish-gaikwad2055_blueprints2025-iitdelhi-entrepreneurship-activity-7296339944069824512-gsV1?utm_source=share&utm_medium=member_desktop&rcm=ACoAAErbVJsBJw6jHtS7-6Rl8GcGYu-CJFf99oE' }
-        },
-        {
-            id: 'ACHV-004',
-            title: 'Hackathon Problem Statement Contributor',
-            date: 'AUG 2025',
-            tag: 'SYS.CONTRIB',
-            status: 'MERGED',
-            image: '/achievements/tutps.png',
-            description: 'Contributed the original problem statement selected for a government hackathon focused on smart parking solutions.',
-            link: { label: 'LINKEDIN', url: 'https://www.linkedin.com/posts/girish-gaikwad2055_securefestops-govtech-aiforsafety-activity-7353242540252229633-pfgt?utm_source=share&utm_medium=member_desktop&rcm=ACoAAErbVJsBJw6jHtS7-6Rl8GcGYu-CJFf99oE' }
+            image: '/achievements/HackClub.png',
+            description: 'Won a 50,000 INR iPad and a $20 domain grant from an American Hack Club event for building exceptional projects.',
+            link: { label: 'VIEW_RECORD', url: 'https://www.linkedin.com/posts/gowtham-c-d-700245358_hackclub-softwareengineering-fullstackdevelopment-ugcPost-7465068369634025479-qsI_/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFkGQbABpFa-Qr3m84e8C_w9ciodsXzXk8k' }
         }
     ],
     clg: {

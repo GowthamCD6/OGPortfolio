@@ -102,7 +102,7 @@ const content: contentSection[] = [
       title: 'Achievements',
       description: (
         <div>
-          Completed <span className="text-blue-400">challenging projects</span> and earned <span className="text-blue-400">recognition</span> in the tech industry
+          Delivered <span className="text-blue-400">impactful projects</span>, mentored <span className="text-blue-400">hundreds of students</span>, and earned <span className="text-blue-400">international recognition</span>.
         </div>
       ),
     },
