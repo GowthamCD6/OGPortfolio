@@ -1,5 +1,6 @@
 'use client';
-import { Section } from '@/lib/redux/slices/sectionSlice/sectionSlice';
+import { Section as SectionType } from '@/lib/redux/slices/sectionSlice/sectionSlice';
+import { Section } from '@/components';
 import { Github, Linkedin, Mail, Instagram, Laptop, Smartphone, Headphones, Monitor, Terminal, Keyboard, Server, Camera } from 'lucide-react';
 import Image from 'next/image';
 import { motion } from 'framer-motion';
@@ -51,14 +52,14 @@ export default function PersonalInfo() {
       <div className="mx-auto w-full max-w-6xl px-6 py-10 md:px-12 md:py-16 relative z-10">
 
         {/* ================= IDENTITY MODULE ================= */}
-        <motion.section
-          id="profile"
-          className="flex flex-col lg:flex-row gap-10 mb-24 scroll-mt-10"
-          variants={containerVariants}
-          initial="hidden"
-          whileInView="show"
-          viewport={{ once: true, margin: "-50px" }}
-        >
+        <Section id="profile" className="mb-24 scroll-mt-10">
+          <motion.div
+            className="flex flex-col lg:flex-row gap-10"
+            variants={containerVariants}
+            initial="hidden"
+            whileInView="show"
+            viewport={{ once: true, margin: "-50px" }}
+          >
           <motion.div className="flex-1 flex flex-col justify-center" variants={itemVariants}>
             <div className="text-[10px] font-mono text-gray-400 tracking-[0.3em] uppercase mb-4 opacity-80">
               {'>'} INITIALIZING_USER_PROFILE...
@@ -163,17 +164,17 @@ export default function PersonalInfo() {
             </div>
           </motion.div>
 
-        </motion.section>
+          </motion.div>
+        </Section>
 
         {/* ================= HARDWARE LOADOUT ================= */}
-        <motion.section
-          id="loadout"
-          className="mb-24 scroll-mt-10"
-          variants={containerVariants}
-          initial="hidden"
-          whileInView="show"
-          viewport={{ once: true, margin: "-50px" }}
-        >
+        <Section id="loadout" className="mb-24 scroll-mt-10">
+          <motion.div
+            variants={containerVariants}
+            initial="hidden"
+            whileInView="show"
+            viewport={{ once: true, margin: "-50px" }}
+          >
           <motion.div variants={itemVariants} className="flex items-center gap-4 mb-8">
             <h2 className="text-2xl md:text-3xl font-black text-white uppercase tracking-tight">
               Hardware_Matrix
@@ -190,18 +191,18 @@ export default function PersonalInfo() {
               />
             ))}
           </motion.div>
-        </motion.section>
+          </motion.div>
+        </Section>
 
 
         {/* ================= NEW SECTION: VISUAL RECORDS (IMAGES) ================= */}
-        <motion.section
-          id="gallery"
-          className="mb-24 scroll-mt-10"
-          variants={containerVariants}
-          initial="hidden"
-          whileInView="show"
-          viewport={{ once: true, margin: "-100px" }}
-        >
+        <Section id="gallery" className="mb-24 scroll-mt-10">
+          <motion.div
+            variants={containerVariants}
+            initial="hidden"
+            whileInView="show"
+            viewport={{ once: true, margin: "-100px" }}
+          >
           <motion.div variants={itemVariants} className="flex items-center gap-4 mb-12">
             <div className="relative">
               <Camera size={32} className="text-[#fcee0a] absolute -top-8 -left-6 opacity-20" />
@@ -243,17 +244,17 @@ export default function PersonalInfo() {
               </div>
             ))}
           </motion.div>
-        </motion.section>
+          </motion.div>
+        </Section>
 
         {/* ================= DECRYPTED LOG ================= */}
-        <motion.section
-          id="about"
-          className="mb-20 scroll-mt-10 max-w-4xl"
-          variants={containerVariants}
-          initial="hidden"
-          whileInView="show"
-          viewport={{ once: true, margin: "-50px" }}
-        >
+        <Section id="about" className="mb-20 scroll-mt-10 max-w-4xl">
+          <motion.div
+            variants={containerVariants}
+            initial="hidden"
+            whileInView="show"
+            viewport={{ once: true, margin: "-50px" }}
+          >
           <motion.div variants={itemVariants} className="flex items-center gap-4 mb-8">
             <h2 className="text-2xl md:text-3xl font-black text-white uppercase tracking-tight flex items-center gap-3">
               <Terminal size={28} className="text-[#fcee0a]" />
@@ -303,7 +304,8 @@ export default function PersonalInfo() {
               <div className="w-2 h-4 bg-[#00f0ff] animate-pulse mt-4"></div>
             </div>
           </motion.div>
-        </motion.section>
+          </motion.div>
+        </Section>
 
       </div>
     </div>

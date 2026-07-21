@@ -5,7 +5,7 @@ import { useEffect, useRef } from 'react';
 
 export default function Section({ children, id, className }: { children: React.ReactNode; id: string; className?: string }) {
   const ref = useRef<HTMLElement>(null);
-  const isInView = useInView(ref);
+  const isInView = useInView(ref, { margin: "-40% 0px -40% 0px" });
   const dispatch = useDispatch();
 
   useEffect(() => {

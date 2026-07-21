@@ -1,5 +1,5 @@
 import { FileTextIcon, Github, Linkedin, Mail, TwitterIcon } from "lucide-react";
-import { cncvault, devrank, elastica, evapro, globalxport, governai, recovery, studysnap, vanadhikar } from "../../public/projects";
+import { studenttracking } from "../../public/projects";
 import { Laptop, Smartphone, Headphones, Monitor, Server, Tablet } from 'lucide-react';
 
 export const myself = {
@@ -110,7 +110,7 @@ export const myself = {
             role: 'Technical Member',
             date: 'Sep 2024 - Jan 2027',
             tag: 'SYS.TECH',
-            image: '/bit.png',
+            image: '/work/bit.png',
             description: [
                 'Gained valuable work exposure to various modern technologies.',
                 'Acquired deep knowledge of college management systems and contributed to related technical initiatives.',
@@ -134,77 +134,13 @@ export const myself = {
     ],
     projects: [
         {
-            href: '/apps/globalxport',
-            name: 'GlobalXport',
+            href: '/apps/student-tracking',
+            name: 'Student-Tracking',
             full: true,
-            description: 'AI-powered platform that automates international trade compliance, export documentation, and logistics to simplify cross-border shipping.',
-            image: { src: globalxport },
-            link: "https://globalxport.tech"
-        },
-        {
-            href: '/apps/StudySnap',
-            name: 'StudySnap',
-            full: true,
-            image: { src: studysnap },
-            description: 'AI-powered study assistant that provides students with syllabus-aligned lessons, instant step-by-step explanations, and interactive quizzes tailored to specific educational boards like CBSE and ICSE.',
-            link: "https://future-stack-gen-ai-hackathon.vercel.app/"
-        },
-        {
-            href: '/apps/Cnc-Vault',
-            name: 'Cnc-Vault',
-            full: false,
-            image: { src: cncvault },
-            description: 'centralized management system designed to provide secure, enterprise-level access to CNC machine programs, PLC logic, and configuration data for industrial engineering.',
-            link: "https://cnc-machines.vercel.app/"
-        },
-        {
-            href: '/apps/VanAdhikar',
-            name: 'VanAdhikar',
-            full: false,
-            image: { src: vanadhikar },
-            description: 'digital platform that streamlines Forest Rights Act (FRA) claims by digitizing legacy documents and tracking land rights through a live, interactive 3D map.',
-            link: "https://van-adhikar.vercel.app/"
-        },
-        {
-            href: '/apps/evapro',
-            name: 'Evapro',
-            full: false,
-            image: { src: evapro },
-            description: 'AI-powered evaluation system designed to automatically assess and grade flowcharts, algorithms, and pseudocode for academic and coding competitions.',
-            link: "https://evapro-jet.vercel.app/"
-        },
-        {
-            href: '/apps/recovery',
-            name: 'Recovery',
-            full: false,
-            image: { src: recovery },
-            description: 'Integrated cybersecurity and investigation platform designed to streamline incident response, digital evidence gathering, and secure data recovery processes.',
-            link: "https://khacks-eta.vercel.app/"
-        },
-        {
-            href: '/apps/govern-ai',
-            name: 'Govern-AI',
-            full: false,
-            image: { src: governai },
-            description: 'AI-powered platform for government agencies to streamline policy-making, citizen engagement, and public service delivery.',
-            link: "https://govern-ai-dev.vercel.app/"
-        },
-        {
-            href: '/apps/elastica',
-            name: 'Elastica',
-            full: false,
-            image: { src: elastica },
-            description: 'An eco-friendly e-commerce platform that sells sustainable home, garden, and fitness products—like handcrafted planters and dumbbells—made from recycled industrial rubber by women artisans.',
-            link: "https://www.elasticastore.in/"
-        },
-        {
-            href: '/apps/devrank',
-            name: 'DevRank',
-            full: true,
-            image: { src: devrank },
-            description: 'Developer evaluation platform that analyzes coding activity, GitHub contributions, and project portfolios to automatically score and rank software engineers.',
-            link: "http://dev-rank.vercel.app/"
-        },
+            image: { src: studenttracking },
+            description: 'A comprehensive evaluation and tracking platform for Faculty to monitor student progress, attendance, skills, and daily tasks.',
+            link: "https://pcdp.bitsathy.ac.in/stf/pbl"
+        }
     ],
     achievements: [
         {
@@ -253,6 +189,6 @@ export const myself = {
         degree: "B.Tech. in Information Technology",
         duration: "2024 - 2028",
         currentYear: "3rd Year Student",
-        img: "/bit.png"
+        img: "/work/bit.png"
     }
 };
