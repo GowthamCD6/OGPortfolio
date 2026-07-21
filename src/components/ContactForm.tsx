@@ -39,7 +39,7 @@ export default function ContactForm() {
         from_name: formData.get('person_name') as string,
         to_name: 'GOWTHAM C D',
         from_email: formData.get('email') as string,
-        to_email: 'your-email@example.com',
+        to_email: 'gowthamnaveen124@gmail.com',
         message: formData.get('message') as string,
         company: formData.get('company') as string,
     };

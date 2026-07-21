@@ -246,7 +246,19 @@ function FileSection({ id, title, url }: { id: string; title: string; url: strin
             <BottomRightArrow />
           </motion.span>
         )}
-        <Link href={`${url}#${id}`} className={clsx('flex items-center hover:text-white px-[4px] p-0.5 transition-colors duration-300 hover:bg-dark_border/50 rounded-sm mb-0.5', isVisible ? 'text-blue-100' : 'text-gray-500')}>
+        <Link 
+          href={`${url}#${id}`} 
+          onClick={(e) => {
+            if (window.location.pathname === url) {
+              e.preventDefault();
+              const target = document.getElementById(id);
+              if (target) {
+                target.scrollIntoView({ behavior: 'smooth' });
+              }
+            }
+          }}
+          className={clsx('flex items-center hover:text-white px-[4px] p-0.5 transition-colors duration-300 hover:bg-dark_border/50 rounded-sm mb-0.5', isVisible ? 'text-blue-100' : 'text-gray-500')}
+        >
           {subSectionsIcons[splitId] ? <div className="mr-2">{subSectionsIcons[splitId]}</div> : <div className="mr-3 w-4" />}
           <p className="leading-5">{title}</p>
         </Link>
@@ -265,7 +277,7 @@ function FileContent({ name, icon, url, indent, active }: FileProps & { active: 
   }
 
   return (
-    <Link href={url} scroll={false} style={{ paddingLeft: indent * 16 + 22 }} className={clsx(itemsCSS, active && 'bg-gray-200')}>
+    <Link href={url} prefetch={true} scroll={false} style={{ paddingLeft: indent * 16 + 22 }} className={clsx(itemsCSS, active && 'bg-gray-200')}>
       <div className="ml-4 mr-2 relative">{icon}</div> <p>{name}</p>
     </Link>
   );

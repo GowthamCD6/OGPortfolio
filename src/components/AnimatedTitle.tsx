@@ -55,12 +55,22 @@ export default function AnimatedTitle() {
         if (typeof action.value === 'number') {
           await sleep(action.value);
         } else if (!hasCanceled_) {
-          await action.controller.start(action.value);
+          try {
+            await action.controller.start(action.value);
+          } catch (error) {
+            // Ignore unmounted errors
+          }
         }
       }
-      animateWords();
+      if (!hasCanceled_) animateWords();
     };
-    animateWords();
+
+    const startAnimation = async () => {
+      await sleep(100); // Give Framer Motion time to mount controllers
+      if (!hasCanceled_) animateWords();
+    };
+    
+    startAnimation();
     return () => {
       hasCanceled_ = true;
     };

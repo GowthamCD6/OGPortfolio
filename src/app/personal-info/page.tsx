@@ -233,6 +233,8 @@ export default function PersonalInfo() {
                     src={src}
                     alt={`Gallery Image ${index + 1}`}
                     fill
+                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
+                    quality={100}
                     className="object-cover object-top grayscale contrast-125 brightness-75 group-hover:grayscale-0 group-hover:contrast-100 group-hover:brightness-100 transition-all duration-500 group-hover:scale-105"
                   />
                   {/* Scanlines */}

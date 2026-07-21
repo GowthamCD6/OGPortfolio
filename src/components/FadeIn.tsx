@@ -33,7 +33,7 @@ export function FadeIn({ variants, viewportProp, ...props }: React.ComponentProp
               visible: { opacity: 1 },
             }
       }
-      transition={{ duration: 0.5 }}
+      transition={{ duration: 0.15 }}
       {...(isInStaggerGroup
         ? {
             viewport: viewportProp || {},
@@ -61,7 +61,7 @@ export function FadeInStagger({ faster = false, once = false, ...props }: React.
           : {
               viewport,
             })}
-        transition={{ staggerChildren: faster ? 0.09 : 0.2 }}
+        transition={{ staggerChildren: faster ? 0.04 : 0.08 }}
         {...props}
       />
     </FadeInStaggerContext.Provider>

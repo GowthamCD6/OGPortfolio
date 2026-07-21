@@ -39,25 +39,10 @@ export const myself = {
             src: "/media/IsThereSomeoneElse.mp4"
         },
         {
-            name: "SUNFLOWER X AM I DREAMING",
-            artist: "Post Malone, Swae Lee",
-            src: "/media/sunflowerxdreaming.mp3"
-        },
-        {
-            name: "The Living TombStone",
-            artist: "Sam Haft",
-            src: "/media/TheLivingTombstone.mp3"
-        },
-        {
             name: "New Jeans",
             artist: "Jiandro x Dxrkaii",
             src: "/media/NewJeans.mp3"
-        },
-        {
-            name: "One Of The Girls",
-            artist: "The Weeknd, JENNIE & Lily Rose Depp",
-            src: "/media/OneOFtheGirls.mp3"
-        },
+        }
     ],
     hardwareData: [
         {
@@ -151,7 +136,7 @@ export const myself = {
             status: 'COMPLETED',
             image: '/achievements/salemSchool.jpeg',
             description: 'Visited Salem School to develop and deliver a comprehensive school management project, bridging the gap between education and technology.',
-            link: { label: 'VIEW_RECORD', url: '#' }
+            link: { label: 'VIEW_RECORD', url: 'https://www.linkedin.com/in/gowtham-c-d-700245358/' }
         },
         {
             id: 'ACHV-002',
@@ -161,7 +146,7 @@ export const myself = {
             status: 'VERIFIED',
             image: '/achievements/Seminor.jpeg',
             description: 'Conducted a 3-month intensive seminar for over 300 students, teaching modern frontend development and empowering the next generation of engineers.',
-            link: { label: 'VIEW_RECORD', url: '#' }
+            link: { label: 'VIEW_RECORD', url: 'https://www.linkedin.com/in/gowtham-c-d-700245358/' }
         },
         {
             id: 'ACHV-003',

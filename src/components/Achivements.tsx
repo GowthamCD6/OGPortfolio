@@ -79,7 +79,8 @@ function AchievementCard({ data }: { data: typeof achievements[0] }) {
             src={data.image}
             alt={data.title}
             fill
-            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+            quality={100}
+            sizes="350px"
             className="object-cover grayscale opacity-40 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700 ease-in-out"
           />
         )}

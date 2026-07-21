@@ -145,6 +145,7 @@ function Tooltip({ icon, text, active, handleMouseClick }: TooltipProps) {
   return (
     <div className="relative w-full flex justify-center">
       <button
+        suppressHydrationWarning
         onFocus={handleFocus}
         onClick={handleMouseClick}
         onMouseEnter={handleMouseIn}

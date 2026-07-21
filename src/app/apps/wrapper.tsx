@@ -68,7 +68,7 @@ export default async function AppsLayout({ appData, children }: { appData: App; 
                       alt={`${appData.title} hero image`}
                       className="object-cover grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700 ease-in-out z-0"
                       sizes="(min-width: 1216px) 76rem, 100vw"
-                      priority
+                      quality={100}
                     />
 
                     <div
