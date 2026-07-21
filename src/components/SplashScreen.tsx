@@ -39,6 +39,7 @@ export default function SplashScreen() {
                 src="/logos/gg.png" 
                 alt="GOWTHAM C D Logo"
                 fill
+                sizes="(max-width: 640px) 80px, 96px"
                 className="object-contain"
                 priority
               />

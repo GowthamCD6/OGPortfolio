@@ -43,6 +43,7 @@ export default function AboutMe() {
                 src={myself.profilePicture}
                 alt="Profile View"
                 fill
+                sizes="(max-width: 768px) 112px, 144px"
               />
               <div
                 className="absolute inset-0 opacity-30 mix-blend-overlay pointer-events-none z-10"
@@ -123,6 +124,7 @@ export default function AboutMe() {
                 src={myself.clg.img}
                 alt="Institution Logo"
                 fill
+                sizes="56px"
                 className="object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
               />
               <div className="absolute inset-0 bg-[#fcee0a] mix-blend-color opacity-0 group-hover:opacity-20 transition-opacity"></div>

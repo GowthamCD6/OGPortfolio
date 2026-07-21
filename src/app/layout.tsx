@@ -24,10 +24,22 @@ export default async function RootLayout({ children }: { children: React.ReactNo
   const mdxSectionEntries = (await Promise.all(mdxPages.map(async (filename) => ['/' + filename.replace(/(^|\/)page\.mdx$/, ''), (await import(`./${filename}`)).sections]))) as Array<
     [string, Section[]]
   >;
-  const tsxPages = await glob('**/page.tsx', { cwd: 'src/app' });
-  const tsxSectionEntries = (await Promise.all(tsxPages.map(async (filename) => ['/' + filename.replace(/(^|\/)page\.tsx$/, ''), (await import(`./${filename}`)).sections]))) as Array<
-    [string, Section[]]
-  >;
+  const tsxSectionEntries = [
+    ['/', [
+      { index: 0, title: 'About Me', id: 'about-me' },
+      { index: 1, title: 'Work Experience', id: 'work-experience' },
+      { index: 2, title: 'Skills', id: 'skills' },
+      { index: 3, title: 'My Work', id: 'my-work' },
+      { index: 4, title: 'Achievements', id: 'achievements' },
+      { index: 5, title: 'Contact Me', id: 'contact' },
+    ]],
+    ['/personal-info', [
+      { index: 0, id: 'profile', title: 'Identity.sys' },
+      { index: 1, id: 'loadout', title: 'Hardware_Matrix' },
+      { index: 2, id: 'gallery', title: 'Digital_Collection' },
+      { index: 3, id: 'about', title: 'Decrypted_Log.md' },
+    ]]
+  ] as Array<[string, Section[]]>;
 
   const allSections = Object.fromEntries([...mdxSectionEntries, ...tsxSectionEntries]);
 

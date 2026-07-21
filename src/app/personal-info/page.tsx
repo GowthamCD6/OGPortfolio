@@ -12,7 +12,7 @@ import { EffectComposer, Bloom, Noise, ChromaticAberration } from '@react-three/
 import * as THREE from 'three';
 import { myself } from '@/data/myself';
 
-export const sections = [
+const sections = [
   { id: 'profile', title: 'Identity.sys' },
   { id: 'loadout', title: 'Hardware_Matrix' },
   { id: 'gallery', title: 'Digital_Collection' },
@@ -77,6 +77,7 @@ export default function PersonalInfo() {
                     src={myself.profilePicture}
                     alt="GOWTHAM C D"
                     fill
+                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                     className="object-cover object-top grayscale contrast-125 group-hover:grayscale-0 group-hover:contrast-100 transition-all duration-500"
                   />
                   <div
@@ -152,7 +153,7 @@ export default function PersonalInfo() {
                   <EffectComposer enabled={true} multisampling={0}>
                     {/* Heavy Bloom is critical for the Black Hole glow effect */}
                     <Bloom luminanceThreshold={0.1} luminanceSmoothing={0.9} intensity={2.5} mipmapBlur radius={0.8} />
-                    <ChromaticAberration offset={new THREE.Vector2(0.002, 0.002)} radialModulation={1} modulationOffset={0} />
+                    <ChromaticAberration offset={new THREE.Vector2(0.002, 0.002)} radialModulation={true} modulationOffset={0} />
                     <Noise opacity={0.12} />
                   </EffectComposer>
                 </Canvas>

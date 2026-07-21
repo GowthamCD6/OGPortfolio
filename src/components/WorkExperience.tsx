@@ -114,6 +114,7 @@ function WorkRole({
                   src={image}
                   alt={`${company} logo`}
                   fill
+                  sizes="(max-width: 768px) 80px, 112px"
                   className="object-contain p-1 grayscale opacity-70 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-500 ease-in-out"
                 />
               </div>
@@ -129,6 +130,7 @@ function WorkRole({
                 src={image}
                 alt={`${company} logo`}
                 fill
+                sizes="64px"
                 className="object-contain p-1 grayscale opacity-70"
               />
             </div>

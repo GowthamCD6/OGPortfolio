@@ -361,6 +361,7 @@ export default function Skills() {
                         className="object-contain grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-110 transition-all duration-500"
                         alt={`${skill.name} module`}
                         fill
+                        sizes="(max-width: 768px) 48px, 64px"
                       />
                     </div>
 

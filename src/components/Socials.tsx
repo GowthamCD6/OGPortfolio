@@ -29,7 +29,7 @@ export default function Socials({ className }: { className?: string; invert?: bo
     <FadeInStagger role="list" className={clsx('flex gap-x-4 text-white mt-5', className)}>
       {myself.socials.map((socialMediaProfile) => (
         <FadeIn key={socialMediaProfile.name}>
-          <Link href={socialMediaProfile.url} target="_blank" aria-label={socialMediaProfile.title} className="transition hover:text-white/80 duration-200">
+          <Link href={socialMediaProfile.url} target="_blank" aria-label={socialMediaProfile.name} className="transition hover:text-white/80 duration-200">
             {socialMediaProfile.icon}
           </Link>
         </FadeIn>

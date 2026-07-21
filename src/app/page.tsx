@@ -13,7 +13,7 @@ const Architecture3D = dynamic(() => import('@/components/Architecture3D'), { ss
 //   description: 'Personal portfolio and system interface.',
 // };
 
-export const sections = [
+const sections = [
   { index: 0, title: 'About Me', id: 'about-me' },
   { index: 1, title: 'Work Experience', id: 'work-experience' },
   { index: 2, title: 'Skills', id: 'skills' },
@@ -95,7 +95,7 @@ const content: contentSection[] = [
     sectionHeader: {
       icon: (
         <>
-          <Explorer height="28" width="28" />
+          <Explorer height={28} width={28} />
           <span className="bg-blue-400 icon-blur absolute inset-0 -z-10"></span>
         </>
       ),

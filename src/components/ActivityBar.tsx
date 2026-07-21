@@ -45,7 +45,7 @@ export default function ActivityBar({ sections, allApps, allLeetcode }: { sectio
   const [showSettings, setShowSettings] = useState(false);
 
   useEffect(() => {
-    dispatch(sectionSlice.actions.setSections({ sections: sections[pathname] }));
+    dispatch(sectionSlice.actions.setSections({ sections: sections[pathname] || [] }));
   }, [pathname, dispatch, sections]);
 
   return (
