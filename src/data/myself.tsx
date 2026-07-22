@@ -1,3 +1,6 @@
+//this is the file where the user data need to enter to display in the portal
+
+
 import { FileTextIcon, Github, Linkedin, Mail, TwitterIcon } from "lucide-react";
 import { studenttracking } from "../../public/projects";
 import { Laptop, Smartphone, Headphones, Monitor, Server, Tablet } from 'lucide-react';
