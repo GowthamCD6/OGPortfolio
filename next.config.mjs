@@ -26,6 +26,7 @@ const nextConfig = {
   },
   experimental: {
     scrollRestoration: true,
+    optimizeCss: false,
   },
 };
 

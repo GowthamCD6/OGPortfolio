@@ -1,7 +1,7 @@
 'use client'
 
 import { useRef, useMemo } from 'react'
-import { Canvas, useFrame } from '@react-three/fiber'
+import { Canvas } from '@react-three/fiber'
 import { OrbitControls, Html, Float, Grid, Text, Line } from '@react-three/drei'
 import { EffectComposer, Bloom, Noise } from '@react-three/postprocessing'
 import * as THREE from 'three'
@@ -119,7 +119,13 @@ export default function Architecture3D() {
         <div className="animate-pulse text-zinc-300">ACTV</div>
       </div>
       
-      <Canvas camera={{ position: [8, 6, 8], fov: 45 }}>
+      <Canvas 
+        camera={{ position: [8, 6, 8], fov: 45 }}
+        dpr={[1, 1.5]}
+        onCreated={({ gl }) => {
+          gl.setClearColor('#000000');
+        }}
+      >
         <fog attach="fog" args={['#000000', 8, 30]} />
         <ambientLight intensity={0.2} />
         <pointLight position={[10, 10, 10]} intensity={0.5} color="#ffffff" />

@@ -34,6 +34,8 @@ export const metadata = {
     <iframe className='w-full aspect-video mt-12'
       title='Youtube player'
       sandbox='allow-same-origin allow-forms allow-popups allow-scripts allow-presentation'
+      allow='compute-pressure'
+      loading='lazy'
       src={`https://youtube.com/embed/${leetData.videoId}?autoplay=0&t=13`}>
     </iframe>
 
@@ -308,4 +310,3 @@ export const metadata = {
     </Section>
     [//]: #ExamplesEnd
 </Container>
-

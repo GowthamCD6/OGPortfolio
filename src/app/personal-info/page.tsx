@@ -142,7 +142,19 @@ export default function PersonalInfo() {
             <div className="flex-1 relative cursor-grab active:cursor-grabbing overflow-hidden">
               {/* REACT THREE FIBER CANVAS */}
               {isMounted ? (
-                <Canvas camera={{ position: [5, 10, 8], fov: 45 }} className="w-full h-full" gl={{ antialias: false }}>
+                <Canvas 
+                  camera={{ position: [5, 10, 8], fov: 45 }} 
+                  className="w-full h-full" 
+                  gl={{ antialias: false }}
+                  dpr={[1, 1.5]}
+                  onCreated={({ gl }) => {
+                    const canvas = gl.domElement;
+                    const handleContextLost = (e: Event) => {
+                      e.preventDefault();
+                    };
+                    canvas.addEventListener('webglcontextlost', handleContextLost);
+                  }}
+                >
                   <color attach="background" args={['#020202']} />
 
                   {/* No lights needed! A black hole emits its own light via the accretion disk */}
@@ -540,6 +552,7 @@ const photonFragShader = /* glsl */ `
 // ─── AccretionDisk Mesh ──────────────────────────────────────────────────────
 function AccretionDisk() {
   const matRef = useRef<THREE.ShaderMaterial>(null);
+  const timeRef = useRef(0);
 
   const uniforms = useMemo(
     () => ({
@@ -550,8 +563,9 @@ function AccretionDisk() {
     []
   );
 
-  useFrame(({ clock }) => {
-    if (matRef.current) matRef.current.uniforms.uTime.value = clock.getElapsedTime();
+  useFrame((_, delta) => {
+    timeRef.current += delta;
+    if (matRef.current) matRef.current.uniforms.uTime.value = timeRef.current;
   });
 
   return (
@@ -577,11 +591,13 @@ function AccretionDisk() {
 // ─── Lensing Arc (Billboard) ─────────────────────────────────────────────────
 function LensingArc() {
   const matRef = useRef<THREE.ShaderMaterial>(null);
+  const timeRef = useRef(0);
 
   const uniforms = useMemo(() => ({ uTime: { value: 0 } }), []);
 
-  useFrame(({ clock }) => {
-    if (matRef.current) matRef.current.uniforms.uTime.value = clock.getElapsedTime();
+  useFrame((_, delta) => {
+    timeRef.current += delta;
+    if (matRef.current) matRef.current.uniforms.uTime.value = timeRef.current;
   });
 
   return (

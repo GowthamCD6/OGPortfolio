@@ -69,7 +69,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
               <MusicPlayer />
             </UiProvider>
           </MusicProvider>
-          <Analytics />
+          {process.env.NODE_ENV === 'production' && <Analytics />}
         </Providers>
       </body>
     </html>
