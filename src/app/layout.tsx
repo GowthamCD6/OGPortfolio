@@ -21,9 +21,18 @@ export const metadata: Metadata = {
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
   const mdxPages = await glob('**/*.mdx', { cwd: 'src/app' });
-  const mdxSectionEntries = (await Promise.all(mdxPages.map(async (filename) => ['/' + filename.replace(/(^|\/)page\.mdx$/, ''), (await import(`./${filename}`)).sections]))) as Array<
-    [string, Section[]]
-  >;
+  const mdxSectionEntries = (
+    await Promise.all(
+      mdxPages.map(async (filename) => {
+        try {
+          const mod = await import(`./${filename}`);
+          return ['/' + filename.replace(/(^|\/)page\.mdx$/, ''), mod.sections || []];
+        } catch {
+          return ['/' + filename.replace(/(^|\/)page\.mdx$/, ''), []];
+        }
+      })
+    )
+  ) as Array<[string, Section[]]>;
   const tsxSectionEntries = [
     ['/', [
       { index: 0, title: 'About Me', id: 'about-me' },

@@ -2,7 +2,7 @@
 
 
 import { FileTextIcon, Github, Linkedin, Mail, TwitterIcon } from "lucide-react";
-import { studenttracking } from "../../public/projects";
+import { studenttracking, sbp } from "../../public/projects";
 import { Laptop, Smartphone, Headphones, Monitor, Server, Tablet } from 'lucide-react';
 
 export const myself = {
@@ -117,7 +117,9 @@ export const myself = {
                 'Streamlined operations by integrating real-time inventory control, logistics tracking, and automated sales invoicing.',
                 'Designed and built secure, high-performance database schemas and APIs to digitize and automate manual workflows.'
             ],
-            links: []
+            links: [
+                { label: 'LIVE_SYSTEM', url: 'https://sbp.tylo.co.in' }
+            ]
         }
     ],
     projects: [
@@ -128,6 +130,14 @@ export const myself = {
             image: { src: studenttracking },
             description: 'A comprehensive evaluation and tracking platform for Faculty to monitor student progress, attendance, skills, and daily tasks.',
             link: "https://pcdp.bitsathy.ac.in/stf/pbl"
+        },
+        {
+            href: '/apps/sbp',
+            name: 'SBP - Enterprise ERP',
+            full: true,
+            image: { src: sbp },
+            description: 'A comprehensive ERP & factory automation platform for Sri Buvaneswari Plastics managing production workflows, inventory tracking, raw material logistics, and real-time sales invoicing.',
+            link: "https://sbp.tylo.co.in"
         }
     ],
     achievements: [
