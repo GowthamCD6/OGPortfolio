@@ -2,7 +2,7 @@
 
 
 import { FileTextIcon, Github, Linkedin, Mail, TwitterIcon } from "lucide-react";
-import { studenttracking, sbp } from "../../public/projects";
+import { studenttracking, sbp, hummingtone, primeassociates } from "../../public/projects";
 import { Laptop, Smartphone, Headphones, Monitor, Server, Tablet } from 'lucide-react';
 
 export const myself = {
@@ -138,6 +138,23 @@ export const myself = {
             image: { src: sbp },
             description: 'A comprehensive ERP & factory automation platform for Sri Buvaneswari Plastics managing production workflows, inventory tracking, raw material logistics, and real-time sales invoicing.',
             link: "https://sbp.tylo.co.in"
+        },
+        {
+            href: '/apps/hummingtone',
+            name: 'Hummingtone — Premium Fashion Store',
+            full: true,
+            image: { src: hummingtone },
+            description: 'A full-featured e-commerce platform for a premium clothing brand. Hummingtone offers curated collections for Men & Sports wear with customizable product options. Built with a sleek storefront experience, cart system, real-time product filtering, and a companion Android app published on the Google Play Store — bridging web and mobile retail in a single ecosystem.',
+            link: "https://hummingtone.com",
+            playStore: "https://play.google.com/store/apps/details?id=com.hummingtone"
+        },
+        {
+            href: '/apps/prime-associates',
+            name: 'Prime Associates Loans',
+            full: false,
+            image: { src: primeassociates },
+            description: 'A professional loan facilitation platform for Prime Associates — Loans & Constructions. Covers Home Loans from 7.25% p.a., Mortgage/LAP from 8.50% p.a., Vehicle Loans, and Private-to-Government Bank Takeovers. Features an EMI Calculator, multi-bank syndication (SBI, HDFC, ICICI, Axis, Kotak), zero upfront charges, and doorstep documentation.',
+            link: "https://primeassociatesloans.in"
         }
     ],
     achievements: [

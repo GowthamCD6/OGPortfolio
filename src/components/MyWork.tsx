@@ -90,6 +90,17 @@ export default function MyWork() {
                     <span>[ LIVE_SITE ]</span>
                     <ArrowRightIcon className="w-3 h-3" />
                   </Link>
+                  {project.playStore && (
+                    <Link
+                      href={project.playStore}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center justify-center @2xl:justify-start gap-3 text-[10px] @2xl:text-xs tracking-[0.2em] uppercase font-bold text-[rgb(var(--skills-green,34,197,94))] hover:bg-green-500 hover:text-[#000000] border border-green-500 px-4 py-2 transition-all duration-300 flex-1 @2xl:flex-1"
+                    >
+                      <PlayStoreIcon className="w-3 h-3" />
+                      <span>[ PLAY_STORE ]</span>
+                    </Link>
+                  )}
                 </div>
               </div>
 
@@ -134,6 +145,15 @@ function ArrowRightIcon({ className }: { className?: string }) {
   return (
     <svg viewBox="0 0 24 24" fill="none" className={className} stroke="currentColor" strokeWidth="2">
       <path d="M5 12H19M19 12L12 5M19 12L12 19" />
+    </svg>
+  );
+}
+
+// Google Play Store Icon
+function PlayStoreIcon({ className }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" fill="currentColor" className={className}>
+      <path d="M3.18 23.76a2 2 0 0 0 2.08-.21l12.09-6.98-3.37-3.37L3.18 23.76zM.49 1.05A1.99 1.99 0 0 0 0 2.4v19.2c0 .49.17.94.49 1.35l.07.07 10.76-10.76v-.25L.56.98l-.07.07zM21.74 10.27l-2.83-1.63-3.77 3.77 3.77 3.77 2.85-1.65c.81-.47.81-1.82-.02-2.26zM5.26.45 17.35 7.43l-3.37 3.37L3.18.24A2 2 0 0 1 5.26.45z" />
     </svg>
   );
 }
