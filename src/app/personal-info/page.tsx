@@ -99,6 +99,16 @@ export default function PersonalInfo() {
                 <p className="text-gray-400 font-mono text-[13px] tracking-widest uppercase">
                   Software_Dev_Engineer // Creative_Tech
                 </p>
+                <div className="mt-2 flex flex-col gap-0.5">
+                  <p className="text-[11px] font-mono text-[#00f0ff]/70 tracking-widest uppercase flex items-center gap-1.5">
+                    <span className="text-[#333]">▸</span>
+                    {myself.clg.name}
+                  </p>
+                  <p className="text-[11px] font-mono text-[#a1a1aa]/60 tracking-widest uppercase flex items-center gap-1.5">
+                    <span className="text-[#333]">▸</span>
+                    {myself.clg.degree} · {myself.clg.currentYear}
+                  </p>
+                </div>
               </div>
             </div>
 
