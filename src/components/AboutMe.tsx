@@ -135,13 +135,13 @@ export default function AboutMe() {
                 <div className="flex items-center justify-center sm:justify-start gap-2 mb-1">
                   <GraduationCap size={14} className="text-[#fcee0a]" />
                   <h3 className="text-[14px] font-black text-white uppercase tracking-tight">
-                    {myself.clg.currentYear}
+                    {myself.clg.name}
                   </h3>
                 </div>
                 <p className="text-[11px] font-mono text-[#fcee0a] uppercase">
-                  {myself.clg.name}
+                  {myself.clg.department} · {myself.clg.degree}
                   <span className='text-white ml-4'>
-                    {myself.clg.duration}
+                    ({myself.clg.duration} · {myself.clg.currentYear})
                   </span>
                 </p>
               </div>

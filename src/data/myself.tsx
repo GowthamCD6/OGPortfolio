@@ -1,7 +1,7 @@
 //this is the file where the user data need to enter to display in the portal
 
 
-import { FileTextIcon, Github, Linkedin, Mail, TwitterIcon } from "lucide-react";
+import { FileTextIcon, Github, Linkedin, Mail, TwitterIcon, Instagram } from "lucide-react";
 import { studenttracking, sbp, hummingtone, primeassociates } from "../../public/projects";
 import { Laptop, Smartphone, Headphones, Monitor, Server, Tablet } from 'lucide-react';
 
@@ -32,6 +32,7 @@ export const myself = {
         },
         { name: "LinkedIn", url: "https://www.linkedin.com/in/gowtham-c-d-700245358/", icon: <Linkedin height="16" width="16" className="group-hover:text-blue-400 fill-current first-letter:transition-colors" /> },
         { name: "GitHub", url: "https://github.com/GowthamCD6", icon: <Github height="16" width="16" className="group-hover:text-blue-400 fill-current transition-colors" /> },
+        { name: "Instagram", url: "https://www.instagram.com/myself_gowtham_6/?hl=en", icon: <Instagram height="16" width="16" className="group-hover:text-pink-400 fill-current transition-colors" /> },
         { name: "Resume", url: "#", icon: <FileTextIcon height="16" width="16" className="group-hover:text-blue-400 transition-colors" /> },
         { name: "Twitter", url: "#", icon: <TwitterIcon height="16" width="16" className="group-hover:text-blue-400 fill-current transition-colors" /> },
     ],
@@ -191,6 +192,7 @@ export const myself = {
     ],
     clg: {
         name: "Bannari Amman Institute of Technology",
+        department: "Department of Information Technology",
         degree: "B.Tech. in Information Technology",
         duration: "2024 - 2028",
         currentYear: "3rd Year Student",

@@ -9,6 +9,7 @@ import BottomBar from './BottomBar';
 import Button from './Button';
 import { CodeGroup } from './Code';
 import CollapsableMenu from './CollapsableMenu';
+import ConsoleBio from './ConsoleBio';
 import ContactForm from './ContactForm';
 import Container from './Container';
 import ExpandArrowLink from './ExpandArrowLink';
@@ -40,6 +41,7 @@ export {
   Button,
   CodeGroup,
   CollapsableMenu,
+  ConsoleBio,
   ContactForm,
   Container,
   ExpandArrowLink,
